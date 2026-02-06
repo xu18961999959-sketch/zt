@@ -1,0 +1,73 @@
+{
+  "note_id": "123",
+  "note_data": {
+    "note_id": "123",
+    "title": "盐城选调生是什么？和普通公务员有啥区别",
+    "content": "很多应届生不知道选调生\n其实是很好的上岸途径👇\n📊 选调生是什么？\n简单说就是：\n各省党委组织部\n从高校选拔优秀毕业生\n到基层培养锻炼的公务员\n【和普通公务员的区别】\n• 身份：储备干部vs普通科员\n• 培养：有专门培养计划\n• 发展：晋升相对快\n• 门槛：要求更高\n📊 江苏选调生情况\n【报考条件】\n• 应届毕业生\n• 中共党员或预备党员\n• 学生干部经历\n• 学历一般本科及以上\n• 高校范围有限制\n【考试内容】\n• 笔试：行测+申论（和省考类似）\n• 面试：结构化面试\n【去向】\n• 一般分配到乡镇\n• 干满一定年限可调动\n⚖️ 要不要考选调？\n【优势】\n• 起点高，发展快\n• 组织部管理，受重视\n• 晋升空间大\n【劣势】\n• 门槛高\n• 必须去基层\n• 竞争激烈\n💡 建议\n如果符合条件，优先考虑选调\n是应届生的特权\n📍 你符合选调条件吗？",
+    "tags": [
+      "选调生",
+      "江苏选调",
+      "盐城公务员",
+      "应届生考公",
+      "上岸"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城选调生是什么？和普通公务员有啥区别'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '很多应届生不知道选调生'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '其实是很好的上岸途径👇'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📊 选调生是什么？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '简单说就是：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '各省党委组织部'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '从高校选拔优秀毕业生'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '到基层培养锻炼的公务员'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '【和普通公务员的区别】'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note123_images"
+}

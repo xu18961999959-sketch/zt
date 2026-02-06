@@ -1,0 +1,73 @@
+{
+  "note_id": "001",
+  "note_data": {
+    "note_id": "001",
+    "title": "2026江苏省考盐城招859人！8年老师带你看完整岗位分析",
+    "content": "2026年江苏省考公告正式发布，盐城招录859人！\n\n作为在盐城做了8年公考培训的老师，第一时间给大家整理了完整分析，建议先收藏再看～\n\n📊 **整体数据**\n- 盐城招录总人数：859人\n- 全省招录总人数：8179人\n- 盐城占比：约10.5%\n- 全省报名人数：43.86万人\n- 平均竞争比：54:1（去年42:1）\n\n📍 **盐城各区县招录分布**\n市直机关：XX人\n东台市：XX人\n大丰区：XX人\n亭湖区：XX人\n盐都区：XX人\n建湖县：XX人\n射阳县：XX人\n阜宁县：XX人\n滨海县：XX人\n响水县：XX人\n\n（具体数据以官方公告为准，持续更新中）\n\n⭐ **值得关注的岗位特点**\n\n1️⃣ 限制盐城户籍的岗位增多\n本地人优势更明显，外地竞争者减少\n\n2️⃣ 基层岗位占比提升\n乡镇街道岗位是上岸\"捡漏\"的好机会\n\n3️⃣ 专业限制更精准\n会计、法学、计算机等专业岗位多\n\n4️⃣ 应届生定向岗位\n应届身份很值钱，一定要用好\n\n💡 **张老师的选岗建议**\n\n❶ 不要只看招录人数，要看竞争比\n❷ 盐城本地人优先考虑限户籍岗位\n❸ 应届生别浪费身份，选定向岗\n❹ 专业对口的优先选专业限制岗\n❺ 实在没得选再考虑三不限\n\n📌 **重要时间节点**\n报名时间：具体见公告\n笔试时间：具体见公告\n成绩查询：笔试后约1个月\n\n---\n\n姐妹们还想了解哪个岗位？评论区告诉我，一对一帮你分析！\n\n关于选岗有疑问的，可以私信我，8年选岗经验免费答疑～",
+    "tags": [
+      "盐城公务员",
+      "江苏省考",
+      "2026省考",
+      "盐城",
+      "公考"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '2026江苏省考盐城招859人！8年老师带你看完整岗位分析'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '2026年江苏省考公告正式发布，盐城招录859人！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '作为在盐城做了8年公考培训的老师，第一时间给大家整理了完整分析，建议先收藏再看～'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📊 **整体数据**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 盐城招录总人数：859人'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 全省招录总人数：8179人'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 盐城占比：约10.5%'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 全省报名人数：43.86万人'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 平均竞争比：54:1（去年42:1）'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note001_images"
+}

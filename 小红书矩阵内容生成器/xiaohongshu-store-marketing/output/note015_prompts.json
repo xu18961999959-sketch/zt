@@ -1,0 +1,73 @@
+{
+  "note_id": "015",
+  "note_data": {
+    "note_id": "015",
+    "title": "盐城哪些单位最难进？哪些相对好考？8年经验分享",
+    "content": "盐城公务员，不同单位难度差距很大！\n\n根据这几年的数据和经验，给大家排个难度榜。\n\n🔥 **难度Top5（最难考）**\n\n**1️⃣ 市直热门单位**\n组织部、纪委、两办等\n特点：岗位少、要求高、竞争大\n\n**2️⃣ 垂管单位热门岗**\n税务、海关等\n特点：待遇好、报名多\n\n**3️⃣ 不限专业的市直岗**\n三不限+市直=神仙打架\n竞争比经常100:1以上\n\n**4️⃣ 经济强县的热门岗**\n东台、大丰的好单位\n本地人多，竞争激烈\n\n**5️⃣ 法检系统**\n法院、检察院\n要求高，竞争也大\n\n✅ **相对好考的选择**\n\n**1️⃣ 乡镇岗位**\n竞争比通常最低\n但要接受基层工作\n\n**2️⃣ 偏远县区岗位**\n滨海、响水部分岗位\n知道的人相对少\n\n**3️⃣ 专业限制岗位**\n专业对口的同学优势大\n竞争对手少一大半\n\n**4️⃣ 限户籍岗位**\n盐城本地人的福利\n外地人报不了\n\n**5️⃣ 冷门单位**\n档案局、地方志办等\n没那么\"高大上\"，但好上岸\n\n💡 **选岗策略**\n\n不要只盯着热门单位！\n\n根据自己实力选择：\n- 实力强：可以冲热门\n- 实力一般：选相对好考的\n- 只想上岸：优先竞争小的\n\n---\n\n想知道具体岗位难度？评论区告诉我你想报哪个！",
+    "tags": [
+      "盐城公务员",
+      "公务员难度",
+      "好考岗位",
+      "选岗",
+      "公考"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Xiaohongshu vertical cover (900x1200px). Information-dense Mind Map style. Central main title '盐城哪些单位最难进？哪些相对好考？8年经验分享' in bold Chinese font. Background: solid beige (#F5F5DC) or pale yellow (#FFFACD). Many branches radiating out with icons and key terms. Professional, detailed, knowledge-heavy look. Hand-drawn doodle aesthetics. No photorealism. 'One sheet to understand' vibe. High density information layout.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted, empty space, minimalist"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '盐城公务员，不同单位难度差距很大！'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '根据这几年的数据和经验，给大家排个难度榜。'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '**1️⃣ 市直热门单位**'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '组织部、纪委、两办等'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '特点：岗位少、要求高、竞争大'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '**2️⃣ 垂管单位热门岗**'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '税务、海关等'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '特点：待遇好、报名多'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note015_images"
+}

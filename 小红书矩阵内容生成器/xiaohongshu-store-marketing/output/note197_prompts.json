@@ -1,0 +1,73 @@
+{
+  "note_id": "197",
+  "note_data": {
+    "note_id": "197",
+    "title": "评论区问选岗问题，免费帮你分析",
+    "content": "选岗纠结？\n评论区告诉我你的情况👇\n📝 你需要告诉我：\n1. 你的专业\n2. 你的学历\n3. 是否应届\n4. 有无基层经历\n5. 想报哪个区县\n6. 其他特殊条件\n我帮你分析：\n• 能报什么岗位\n• 哪些岗位竞争小\n• 什么策略最适合你\n📍 举个例子\n【条件】\n法学、本科、应届、无基层经历\n想留市区\n【分析】\n• 可报：法检系统、司法局、各单位法务岗\n• 建议：优先法检系统限应届的\n• 注意：没法考证也能报很多\n⚠️ 说明\n• 评论区留言\n• 我会回复\n• 人多可能慢，但都会回\n📍 来吧，帮你分析！",
+    "tags": [
+      "选岗分析",
+      "免费咨询",
+      "盐城考编",
+      "选岗",
+      "互动"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '评论区问选岗问题，免费帮你分析'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '选岗纠结？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '评论区告诉我你的情况👇'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📝 你需要告诉我：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '1. 你的专业'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '2. 你的学历'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '3. 是否应届'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '4. 有无基层经历'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '5. 想报哪个区县'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note197_images"
+}

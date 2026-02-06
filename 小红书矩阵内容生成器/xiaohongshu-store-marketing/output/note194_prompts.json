@@ -1,0 +1,73 @@
+{
+  "note_id": "194",
+  "note_data": {
+    "note_id": "194",
+    "title": "关于政审体检的问题，统一回复",
+    "content": "政审体检也很多人问\n统一回复👇\n❓1. 政审审什么？\n✅ 本人政治表现、遵纪守法\n   直系亲属有无重大问题\n❓2. 父母有案底影响吗？\n✅ 看情况\n   严重的可能影响\n❓3. 自己有案底能考吗？\n✅ 有犯罪记录不能考\n❓4. 征信有问题影响吗？\n✅ 一般不影响\n   除非被列为失信人\n❓5. 政审需要多久？\n✅ 一般2-4周\n❓6. 体检检查什么？\n✅ 常规体检\n   血压、视力、血常规等\n❓7. 近视能过体检吗？\n✅ 一般岗位可以\n   公安等有要求\n❓8. 色盲能过吗？\n✅ 大部分岗位可以\n❓9. 体检不合格怎么办？\n✅ 可以复检一次\n❓10. 体检费用谁出？\n✅ 一般自己出\n   几百块\n📍 具体问题评论区问",
+    "tags": [
+      "政审",
+      "体检",
+      "公务员政审",
+      "盐城考编",
+      "上岸"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '关于政审体检的问题，统一回复'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '政审体检也很多人问'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '统一回复👇'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❓1. 政审审什么？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '直系亲属有无重大问题'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❓2. 父母有案底影响吗？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '严重的可能影响'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❓3. 自己有案底能考吗？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❓4. 征信有问题影响吗？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note194_images"
+}

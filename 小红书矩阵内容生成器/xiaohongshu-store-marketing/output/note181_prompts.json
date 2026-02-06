@@ -1,0 +1,73 @@
+{
+  "note_id": "181",
+  "note_data": {
+    "note_id": "181",
+    "title": "盐城公务员真实到手工资！不藏着了",
+    "content": "后台天天有人问工资\n今天统一说一下\n盐城公务员的真实待遇👇\n💰 工资构成\n公务员工资 = 基本工资 + 津贴补贴 + 绩效奖金\n另外还有：\n• 公积金（双边）\n• 年终奖\n• 各种补贴\n📊 盐城各区县待遇参考\n【市直机关】\n• 到手：7000-9000/月\n• 公积金：双边2500-3500/月\n• 年终：2-4万\n【亭湖区/盐都区】\n• 到手：6500-8000/月\n• 公积金：双边2000-3000/月\n• 年终：2-3万\n【东台市】\n• 到手：6000-7500/月\n• 公积金：双边2000-3000/月\n• 年终：1.5-2.5万\n• （县区里待遇最好）\n【大丰区】\n• 到手：5800-7200/月\n• 公积金：双边1800-2800/月\n• 年终：1.5-2.5万\n【滨海/响水/射阳/阜宁/建湖】\n• 到手：5500-7000/月\n• 公积金：双边1500-2500/月\n• 年终：1-2万\n【乡镇】\n• 额外有乡镇补贴200-800/月\n⚠️ 重要说明\n1. 以上为大致范围，因单位而异\n2. 事业编待遇略低于公务员\n3. 专技岗看职称，可能更高\n📍 想了解具体岗位待遇？评论区问",
+    "tags": [
+      "盐城公务员工资",
+      "体制内待遇",
+      "盐城编制",
+      "公务员",
+      "上岸"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城公务员真实到手工资！不藏着了'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '后台天天有人问工资'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '今天统一说一下'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '盐城公务员的真实待遇👇'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '💰 工资构成'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '公务员工资 = 基本工资 + 津贴补贴 + 绩效奖金'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '另外还有：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '• 公积金（双边）'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '• 年终奖'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note181_images"
+}

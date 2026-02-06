@@ -1,0 +1,73 @@
+{
+  "note_id": "matrix_006",
+  "note_data": {
+    "note_id": "matrix_006",
+    "title": "交了钱就没人管了，这就是大机构？",
+    "content": "去年报某机构协议班第二个月，我终于忍不住在群里问了一句：老师，请问行测资料分析怎么提速？\n\n三个小时后，回复：可以看一下我们的系统课。\n\n就这？\n\n从那以后我就知道，我交的那3万块钱，大概率是给他们打广告了。\n\n班主任加了我微信之后，基本就是群发通知。我问选岗建议，回复的话术跟百度百科差不多。考完试问分数线，说官网没出等通知。\n\n最讽刺的是，最后他们打电话是问我接不接受调剂报名他们的其他课程。\n\n今年我学乖了，找的盐城本地一家小机构。没有那么多花里胡哨的包装，就是老老实实帮你分析岗位、跟进进度、解答问题。\n\n老师微信说不上秒回，但基本当天都能回。选岗的时候真的给我拉数据分析，不是套话。\n\n说实话，有时候小而专的，比大而泛的靠谱。",
+    "tags": [
+      "公考培训",
+      "协议班",
+      "避坑指南",
+      "考公机构",
+      "盐城考公"
+    ],
+    "persona": "二战逆袭姐"
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a vertical social media cover (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Center Title: '交了钱就没人管了，这就是大机构？'. Visual: Simple, aesthetic office desk setup or minimal abstract shapes. Soft lighting. Color palette: White, soft beige, and sage green. Text: '交了钱就没人管了，这就是大机构？' in bold, elegant Chinese font. Clean minimalist design, like a lifestyle magazine cover.",
+      "negative_prompt": "cluttered, dark, neon, complex, messy, distorted text, low quality"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '去年报某机构协议班第二个月，我终于忍不住在群里问了一句：老师，请问行测资料分析怎么提速？...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '三个小时后，回复：可以看一下我们的系统课。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '就这？...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '从那以后我就知道，我交的那3万块钱，大概率是给他们打广告了。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '班主任加了我微信之后，基本就是群发通知。我问选岗建议，回复的话术跟百度百科差不多。考完试问分数线，说官网没出等通知。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '最讽刺的是，最后他们打电话是问我接不接受调剂报名他们的其他课程。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '今年我学乖了，找的盐城本地一家小机构。没有那么多花里胡哨的包装，就是老老实实帮你分析岗位、跟进进度、解答问题。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '老师微信说不上秒回，但基本当天都能回。选岗的时候真的给我拉数据分析，不是套话。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/notematrix_006_images"
+}

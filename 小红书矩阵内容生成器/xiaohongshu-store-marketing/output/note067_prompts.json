@@ -1,0 +1,73 @@
+{
+  "note_id": "067",
+  "note_data": {
+    "note_id": "067",
+    "title": "盐城面试考场3大禁忌，踩了直接凉",
+    "content": "每年都有笔试第一被翻盘的...\n\n面试考场这3个禁忌，千万别踩！\n\n💣 **禁忌一：答题套路化**\n\n**错误表现**：\n- 开口就是\"各位考官好\"\n- 答题全是模板套话\n- 听起来像背课文\n- 内容空洞没有干货\n\n**考官感受**：\n- 明显是培训班出来的\n- 没有自己的思考\n- 千篇一律，毫无亮点\n\n**正确做法**：\n- 有自己的观点和思考\n- 结合实际案例\n- 自然表达，不要背诵\n\n💣 **禁忌二：紧张到语无伦次**\n\n**错误表现**：\n- 声音发抖，说话结巴\n- 思路混乱，前后矛盾\n- 答非所问，跑题\n- 时间把控失误，超时或太短\n\n**考官感受**：\n- 心理素质差\n- 表达能力有问题\n- 工作中能应对压力吗？\n\n**正确做法**：\n- 考前多模拟练习\n- 深呼吸调整状态\n- 思考清楚再开口\n- 不要求完美，稳定发挥\n\n💣 **禁忌三：仪表举止不当**\n\n**错误表现**：\n- 穿着随意或过于花哨\n- 小动作多（抖腿、摸头发）\n- 眼神飘忽，不敢看考官\n- 坐姿歪斜，不够端正\n\n**考官感受**：\n- 不够重视面试\n- 职业素养不足\n- 难以代表政府形象\n\n**正确做法**：\n- 着装正式得体\n- 保持端正坐姿\n- 适当眼神交流\n- 控制小动作\n\n⭐ **加分项**\n\n✅ 自信但不自负\n✅ 有条理有逻辑\n✅ 结合实际举例\n✅ 真诚自然\n✅ 适当微笑\n\n---\n\n面试紧张怎么办？私信我，教你克服！",
+    "tags": [
+      "盐城公务员",
+      "公务员面试",
+      "面试禁忌",
+      "面试避坑",
+      "公考面试"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城面试考场3大禁忌，踩了直接凉'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '每年都有笔试第一被翻盘的...'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '面试考场这3个禁忌，千万别踩！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '💣 **禁忌一：答题套路化**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**错误表现**：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 开口就是\"各位考官好\"'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 答题全是模板套话'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 听起来像背课文'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 内容空洞没有干货'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note067_images"
+}

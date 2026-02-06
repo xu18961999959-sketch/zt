@@ -1,0 +1,73 @@
+{
+  "note_id": "matrix_007",
+  "note_data": {
+    "note_id": "matrix_007",
+    "title": "普通二本在盐城能考上公务员吗？数据告诉你",
+    "content": "投简历的时候，我恨死\"本科院校\"这四个字了。\n\n每次投完等通知，十份里面九份石沉大海，好不容易有一个面试机会，HR看到我学校名字那个眼神我到现在都忘不了。\n\n大厂进不去，小公司不想去，考研二战没信心，妈妈说不如考公试试，至少笔试面前大家分数说话。\n\n我心想说得轻巧，名校那么多人一起考，普通二本能卷得过？\n\n后来看到一组盐城的数据，真的破了我的防：2025年盐城公务员录用人员里，普通二本占29.68%，普通一本占27.37%。也就是说，超过一半的人都是普通院校毕业的。\n\n原来不是二本不行，是我自己先怂了。\n\n现在在本地找了一家机构系统备考，老师说盐城很多岗位二本考生确实更有机会，帮我筛选了几个合适的岗位。\n\n逆袭不是口号，是看清现实之后还愿意死磕的勇气。",
+    "tags": [
+      "普通二本考公",
+      "学历焦虑",
+      "盐城公务员",
+      "逆袭上岸",
+      "考公加油"
+    ],
+    "persona": "普本逆袭党"
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a vertical social media cover (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Center Title: '普通二本在盐城能考上公务员吗？数据告诉你'. Visual: Simple, aesthetic office desk setup or minimal abstract shapes. Soft lighting. Color palette: White, soft beige, and sage green. Text: '普通二本在盐城能考上公务员吗？数据告诉你' in bold, elegant Chinese font. Clean minimalist design, like a lifestyle magazine cover.",
+      "negative_prompt": "cluttered, dark, neon, complex, messy, distorted text, low quality"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '投简历的时候，我恨死\"本科院校\"这四个字了。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '每次投完等通知，十份里面九份石沉大海，好不容易有一个面试机会，HR看到我学校名字那个眼神我到现在都忘不了。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '大厂进不去，小公司不想去，考研二战没信心，妈妈说不如考公试试，至少笔试面前大家分数说话。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '我心想说得轻巧，名校那么多人一起考，普通二本能卷得过？...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '后来看到一组盐城的数据，真的破了我的防：2025年盐城公务员录用人员里，普通二本占29.68%，普通一本占27.37%。也就是说，超过一半的人都是普通院校毕业的。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '原来不是二本不行，是我自己先怂了。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '现在在本地找了一家机构系统备考，老师说盐城很多岗位二本考生确实更有机会，帮我筛选了几个合适的岗位。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '逆袭不是口号，是看清现实之后还愿意死磕的勇气。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/notematrix_007_images"
+}

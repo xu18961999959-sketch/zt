@@ -1,0 +1,21 @@
+[Gemini 3 Prompt]
+Design an engaging and professional infographic cover for a Xiaohongshu post about the 2026 Jiangsu Civil Service Exam in Yancheng.
+
+**Visual Architecture:**
+- **Type**: Data Report / Knowledge Sharing
+- **Layout**: Center Focus with clear hierarchy.
+- **Style**: 3D Glassmorphism mixed with clean flat data visualization.
+- **Color Palette**: Professional Blue (#0052cc) as primary, with white and soft grey accents for readability.
+
+**Content Elements:**
+1.  **Main Headline**: Render the text "2026盐城省考" in a bold, modern, sans-serif font.
+2.  **Sub-headline**: Render "招录859人" in a contrasting color (e.g., bright orange or yellow) to highlight the data.
+3.  **Visuals**:
+    - A stylized 3D bar chart or pie chart showing growth/stats.
+    - A magnifying glass or document icon representing "Analysis".
+    - Clean background with subtle geometric patterns.
+
+**Technical Specs:**
+- Aspect Ratio: 3:4 (Vertical)
+- Rendering: High fidelity, sharp text, photorealistic materials for 3D elements.
+- Vibe: Authoritative, helpful, urgent but organized.

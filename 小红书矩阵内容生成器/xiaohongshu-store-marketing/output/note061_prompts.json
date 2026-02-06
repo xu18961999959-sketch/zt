@@ -1,0 +1,73 @@
+{
+  "note_id": "061",
+  "note_data": {
+    "note_id": "061",
+    "title": "行测80分学霸笔记：盐城上岸学员分享",
+    "content": "这是我们一位盐城上岸学员的行测备考心得，行测考了81分！\n\n征得她同意后分享给大家，干货满满！\n\n📊 **她的行测成绩变化**\n\n```\n首次模考：58分\n3个月后：72分\n最终考试：81分\n```\n\n🔥 **各模块提分心得**\n\n**【言语理解】从12分提到18分**\n\n核心方法：\n1️⃣ 先看问题，再读文段\n2️⃣ 重点关注转折词（但是、然而、却）\n3️⃣ 找文段的中心句，通常在首尾\n4️⃣ 选项对比，排除偏离主旨的\n\n时间控制：平均每题45秒\n\n**【判断推理】从15分提到20分**\n\n核心方法：\n1️⃣ 图形推理：总结规律，分类记忆\n2️⃣ 定义判断：抓关键词，逐项对比\n3️⃣ 类比推理：词性、词义、逻辑关系\n4️⃣ 逻辑判断：画图辅助，公式套用\n\n技巧：图形推理不会就跳过，别死磕\n\n**【数量关系】从5分提到12分**\n\n核心方法：\n1️⃣ 只做自己会的题型\n2️⃣ 牛吃草、行程、工程必须掌握\n3️⃣ 代入法、赋值法灵活运用\n4️⃣ 实在不会的，蒙同一个选项\n\n策略：数量放最后做，会做的做，不会的蒙\n\n**【资料分析】从14分提到18分**\n\n核心方法：\n1️⃣ 速算技巧必须熟练\n2️⃣ 先看问题，定位材料\n3️⃣ 估算能力很重要\n4️⃣ 比较题用分数比较法\n\n时间控制：资料分析要保证25分钟\n\n**【常识判断】从12分提到13分**\n\n核心方法：\n1️⃣ 不要花太多时间\n2️⃣ 时政热点每天看\n3️⃣ 法律常识重点记\n4️⃣ 会就会，不会就蒙\n\n策略：常识提分空间有限，保持就好\n\n⏰ **时间分配建议**\n\n| 模块 | 题量 | 建议时间 |\n|------|------|---------|\n| 常识 | 20题 | 10分钟 |\n| 言语 | 40题 | 35分钟 |\n| 判断 | 40题 | 35分钟 |\n| 数量 | 15题 | 15分钟 |\n| 资料 | 20题 | 25分钟 |\n\n💡 **她的备考建议**\n\n1️⃣ 错题本很重要，要反复看\n2️⃣ 真题至少刷3遍\n3️⃣ 计时做题，模拟考场\n4️⃣ 弱项重点突破，别平均用力\n\n---\n\n行测有问题的，评论区可以问～",
+    "tags": [
+      "盐城公务员",
+      "行测",
+      "行测技巧",
+      "公考备考",
+      "考公"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '行测80分学霸笔记：盐城上岸学员分享'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '这是我们一位盐城上岸学员的行测备考心得，行测考了81分！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '征得她同意后分享给大家，干货满满！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📊 **她的行测成绩变化**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '```'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '首次模考：58分'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '3个月后：72分'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '最终考试：81分'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '```'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note061_images"
+}

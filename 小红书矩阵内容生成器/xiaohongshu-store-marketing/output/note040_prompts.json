@@ -1,0 +1,73 @@
+{
+  "note_id": "040",
+  "note_data": {
+    "note_id": "040",
+    "title": "什么叫\"捡漏上岸\"？盐城低竞争岗位怎么找",
+    "content": "什么是\"捡漏上岸\"？\n\n就是用相对低的分数，考上相对好的岗位！\n\n今天教你怎么在盐城找这种机会。\n\n🔍 **为什么会有\"漏\"可捡？**\n\n**原因一：信息差**\n很多人不知道这个岗位/不了解实际情况\n\n**原因二：偏见**\n觉得某些单位/地区不好，不愿意报\n\n**原因三：条件限制**\n限制条件多，很多人报不了\n\n**原因四：时间差**\n报名最后才发现，来不及准备\n\n📍 **盐城哪里容易\"捡漏\"？**\n\n**地区维度**\n- 响水、滨海等较偏县区\n- 各县区的乡镇岗位\n- 经济一般但待遇还可以的地方\n\n**单位维度**\n- 不太\"高大上\"的单位\n- 冷门但稳定的部门\n- 新设或调整的岗位\n\n**条件维度**\n- 限盐城户籍的岗位\n- 限冷门专业的岗位\n- 限男性/限女性的岗位\n- 有工作经历要求的岗位\n\n🎯 **找\"漏\"的方法**\n\n**方法一：逆向思维**\n别人不想去的地方，可能正是你的机会\n\n**方法二：数据分析**\n对比往年数据，找出低竞争岗位的规律\n\n**方法三：及时跟踪**\n报名期间关注报名人数，发现冷门岗位\n\n**方法四：用好限制条件**\n你有的条件，正是筛掉竞争对手的工具\n\n⚠️ **捡漏的注意事项**\n\n1️⃣ 捡漏不是捡差的，而是捡适合的\n2️⃣ 要确认岗位实际情况再报\n3️⃣ 低竞争不等于没难度\n4️⃣ 不要只为捡漏而放弃好机会\n\n💡 **张老师的建议**\n\n先确定自己能接受的底线，在底线之上找竞争最小的。\n\n不要为了捡漏去一个你根本不想去的地方！\n\n---\n\n想捡漏的同学，私信我你的条件，帮你找机会！",
+    "tags": [
+      "盐城公务员",
+      "捡漏上岸",
+      "冷门岗位",
+      "低竞争",
+      "选岗"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '什么叫\"捡漏上岸\"？盐城低竞争岗位怎么找'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '什么是\"捡漏上岸\"？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '就是用相对低的分数，考上相对好的岗位！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '今天教你怎么在盐城找这种机会。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '🔍 **为什么会有\"漏\"可捡？**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**原因一：信息差**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '很多人不知道这个岗位/不了解实际情况'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**原因二：偏见**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '觉得某些单位/地区不好，不愿意报'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note040_images"
+}

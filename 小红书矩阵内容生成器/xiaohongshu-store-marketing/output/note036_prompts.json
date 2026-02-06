@@ -1,0 +1,73 @@
+{
+  "note_id": "036",
+  "note_data": {
+    "note_id": "036",
+    "title": "盐城选岗黄金法则：3步选出最适合你的岗位",
+    "content": "做了8年盐城公考，帮200+学员选过岗位。\n\n今天把我的选岗方法论分享出来，学会这3步，选岗不再迷茫！\n\n🥇 **第一步：画出你的\"能报圈\"**\n\n首先，筛选出你能报的所有岗位：\n\n**硬性条件筛选：**\n☑️ 学历符合\n☑️ 专业对口（或不限）\n☑️ 户籍符合\n☑️ 年龄符合\n☑️ 政治面貌符合\n☑️ 基层工作经历符合\n☑️ 其他条件符合\n\n筛完之后，你会得到一个\"可报岗位池\"。\n\n🥈 **第二步：计算\"竞争指数\"**\n\n对每个可报岗位，计算竞争指数：\n\n**竞争指数 = 预估报名人数 ÷ 招录人数**\n\n如何预估报名人数？\n\n**方法一：参考往年数据**\n同岗位或类似岗位的历史报名人数\n\n**方法二：条件推算法**\n限制条件越多，报名人数越少\n- 限专业：减少60%竞争者\n- 限户籍：减少70%竞争者\n- 限应届：减少50%竞争者\n\n**方法三：实时数据跟踪**\n报名期间关注官方公布的报名人数\n\n🥉 **第三步：匹配\"个人优势\"**\n\n最后一步，选择能发挥你优势的岗位：\n\n**优势匹配清单：**\n\n| 你的优势 | 适合岗位 |\n|---------|---------|\n| 专业对口 | 限专业岗位 |\n| 盐城户籍 | 限户籍岗位 |\n| 应届身份 | 限应届岗位 |\n| 分数高 | 竞争大但好的岗位 |\n| 分数一般 | 竞争小的岗位 |\n| 面试能力强 | 面试占比高的岗位 |\n\n💎 **黄金法则总结**\n\n**最优选择 = 能报 + 竞争小 + 发挥优势**\n\n三个条件同时满足的岗位，就是你的最佳选择！\n\n⭐ **实战案例**\n\n学员小王，普通二本，会计专业，盐城本地人。\n\n按这个方法：\n- 第一步：筛出可报岗位32个\n- 第二步：计算竞争指数，排除高于50:1的\n- 第三步：重点看限盐城户籍+限会计专业的\n\n最终选择：XX县财政局，竞争比28:1，成功上岸！\n\n---\n\n选岗有困惑的，私信我发你的条件，帮你分析！",
+    "tags": [
+      "盐城公务员",
+      "选岗攻略",
+      "公考选岗",
+      "选岗方法",
+      "盐城选岗"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城选岗黄金法则：3步选出最适合你的岗位'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '做了8年盐城公考，帮200+学员选过岗位。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '今天把我的选岗方法论分享出来，学会这3步，选岗不再迷茫！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '🥇 **第一步：画出你的\"能报圈\"**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '首先，筛选出你能报的所有岗位：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**硬性条件筛选：**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '☑️ 学历符合'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '☑️ 专业对口（或不限）'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '☑️ 户籍符合'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note036_images"
+}

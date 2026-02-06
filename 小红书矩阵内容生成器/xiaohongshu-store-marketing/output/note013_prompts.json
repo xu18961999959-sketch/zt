@@ -1,0 +1,73 @@
+{
+  "note_id": "013",
+  "note_data": {
+    "note_id": "013",
+    "title": "盐城市直vs县区，到底选哪个？8年选岗经验分享",
+    "content": "每年选岗季，最纠结的问题之一：选市直还是县区？\n\n根据8年的选岗经验，今天给大家一个清晰的分析框架。\n\n⚖️ **市直机关特点**\n\n**优势：**\n✅ 平台高，视野广\n✅ 待遇相对较好\n✅ 工作环境好\n✅ 发展机会多\n\n**劣势：**\n❌ 竞争激烈，难考\n❌ 工作压力可能较大\n❌ 生活成本高\n❌ 晋升竞争也激烈\n\n⚖️ **县区机关特点**\n\n**优势：**\n✅ 竞争相对小，好考\n✅ 生活成本低\n✅ 工作节奏可能较慢\n✅ 离家近（本地人）\n\n**劣势：**\n❌ 发展空间可能受限\n❌ 待遇可能略低\n❌ 资源相对较少\n\n📊 **用数据说话**\n\n市直机关平均竞争比：约XX:1\n县区机关平均竞争比：约XX:1\n\n差距：约X倍\n\n💡 **选择建议**\n\n**选市直的情况：**\n✅ 实力强，分数有把握\n✅ 追求更大发展平台\n✅ 不考虑地域因素\n✅ 愿意承受更大竞争压力\n\n**选县区的情况：**\n✅ 想提高上岸概率\n✅ 本地人，想离家近\n✅ 追求工作生活平衡\n✅ 务实，先上岸再说\n\n🎯 **张老师的观点**\n\n我一直跟学员说：先上岸，再发展。\n\n如果你实力一般，别硬挤市直，县区上岸后发展也不差。\n\n如果你实力强，当然可以冲市直。\n\n关键是认清自己的水平，做出理性选择。\n\n---\n\n纠结的同学，评论区说说你的情况，帮你分析！",
+    "tags": [
+      "盐城公务员",
+      "市直公务员",
+      "县区公务员",
+      "选岗",
+      "公考选岗"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城市直vs县区，到底选哪个？8年选岗经验分享'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '每年选岗季，最纠结的问题之一：选市直还是县区？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '根据8年的选岗经验，今天给大家一个清晰的分析框架。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '⚖️ **市直机关特点**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**优势：**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**劣势：**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 竞争激烈，难考'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 工作压力可能较大'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 生活成本高'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note013_images"
+}

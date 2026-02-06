@@ -1,0 +1,73 @@
+{
+  "note_id": "091",
+  "note_data": {
+    "note_id": "091",
+    "title": "新年福利！报名送价值299选岗指导课",
+    "content": "新年福利来啦！🎉\n\n🎁 **活动内容**\n\n即日起，报名正图教育盐城校区任意课程：\n\n**福利一**：\n报名笔试全程班（3999元）\n➡️ 赠送价值299元一对一选岗指导课\n\n**福利二**：\n报名一对一选岗指导（1999元）\n➡️ 赠送全年岗位信息推送服务\n\n**福利三**：\n老学员推荐新学员\n➡️ 双方各返现100元\n\n⏰ **活动时间**\n\n2026年1月1日 - 1月31日\n**仅限本月，过期恢复原价！**\n\n📌 **课程介绍**\n\n**笔试全程班（3999元）**\n- 行测系统课程\n- 申论系统课程\n- 真题精讲\n- 模考冲刺\n- 全程答疑\n\n**一对一选岗指导（1999元）**\n- 个人条件分析\n- 岗位匹配推荐\n- 竞争比预测\n- 报名策略指导\n\n💡 **为什么选正图教育？**\n\n✅ 盐城本地8年，更懂本地考情\n✅ 200+学员成功上岸\n✅ 全程跟踪，不是报完就不管\n✅ 真实承诺，不夸大效果\n\n---\n\n想了解详情？私信我！",
+    "tags": [
+      "盐城公务员",
+      "正图教育",
+      "公考培训",
+      "新年福利",
+      "考公"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image with modern Chinese design. Title: '新年福利！报名送价值299选岗指导课'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, 4K quality, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '新年福利来啦！🎉'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '🎁 **活动内容**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '即日起，报名正图教育盐城校区任意课程：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '**福利一**：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '报名笔试全程班（3999元）'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '➡️ 赠送价值299元一对一选岗指导课'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '**福利二**：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '报名一对一选岗指导（1999元）'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note091_images"
+}

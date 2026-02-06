@@ -1,0 +1,73 @@
+{
+  "note_id": "144",
+  "note_data": {
+    "note_id": "144",
+    "title": "计算机专业能报盐城哪些岗位？",
+    "content": "计算机专业考公\n选择也不少👇\n📊 计算机专业可报岗位\n【专业对口】\n• 各单位信息中心\n• 网络安全岗\n• 数据管理岗\n• 政务信息化岗\n【大类对口】\n• 限\"计算机类\"\n• 限\"电子信息类\"\n• 限\"理工类\"\n【不限专业】\n• 也可以报\n📊 计算机考公的特点\n【优势】\n• 专业对口岗位稳定有\n• 技术岗竞争相对小\n• 信息化岗位在增加\n【劣势】\n• 岗位总数不如文科多\n• 待遇可能不如去企业\n• 技术可能用不上\n💡 建议\n1. 如果想稳定\n   考公是好选择\n2. 如果追求高薪\n   企业可能更合适\n3. 可以考虑\n   大数据局、网信办等新兴部门\n📍 你是计算机专业吗？",
+    "tags": [
+      "计算机考公",
+      "计算机专业",
+      "盐城省考",
+      "选岗",
+      "上岸"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Xiaohongshu vertical cover (900x1200px). Information-dense Mind Map style. Central main title '计算机专业能报盐城哪些岗位？' in bold Chinese font. Background: solid beige (#F5F5DC) or pale yellow (#FFFACD). Many branches radiating out with icons and key terms. Professional, detailed, knowledge-heavy look. Hand-drawn doodle aesthetics. No photorealism. 'One sheet to understand' vibe. High density information layout.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted, empty space, minimalist"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '计算机专业考公'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '选择也不少👇'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '📊 计算机专业可报岗位'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '【专业对口】'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 各单位信息中心'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 网络安全岗'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 数据管理岗'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 政务信息化岗'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note144_images"
+}

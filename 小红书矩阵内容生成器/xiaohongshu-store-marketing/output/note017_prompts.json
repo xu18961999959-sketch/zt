@@ -1,0 +1,73 @@
+{
+  "note_id": "017",
+  "note_data": {
+    "note_id": "017",
+    "title": "盐城公安岗值得报吗？待遇、工作强度全分析",
+    "content": "公安岗位，在公考中一直是个\"特别\"的存在。\n\n很多人想报又不敢报，今天详细说说盐城公安岗的真实情况。\n\n📊 **盐城公安基本情况**\n\n招录方式：省考/政法干警/单独招录\n体检标准：比普通岗位严格\n体能测试：有专门的体能要求\n政审标准：比普通岗位更严格\n\n💰 **待遇情况**\n\n公安岗位待遇通常比普通公务员高一些：\n- 有警衔工资\n- 有执勤津贴\n- 加班费相对规范\n\n但具体金额根据岗位和级别不同而不同。\n\n⏰ **工作强度**\n\n实话说：公安岗位普遍比较辛苦\n\n**辛苦在哪？**\n- 值班备勤是常态\n- 突发情况随叫随到\n- 节假日难保证休息\n- 基层一线压力大\n\n**不同岗位差异**\n- 派出所：最忙最累\n- 刑警：案件驱动，忙闲不定\n- 交警：室外工作多\n- 机关：相对规律\n\n⚠️ **报考门槛**\n\n**1️⃣ 身体要求**\n- 视力要求（部分岗位裸眼要求）\n- 身高要求\n- 体重要求\n- 无纹身、无疤痕（明显处）\n\n**2️⃣ 体能测试**\n- 1000米/800米跑\n- 立定跳远\n- 引体向上/仰卧起坐\n\n**3️⃣ 政审严格**\n自己和直系亲属都要审查\n\n💡 **适合报考的人**\n\n✅ 身体素质好，能过体能\n✅ 能接受不规律的工作\n✅ 有服务意识和抗压能力\n✅ 家人支持\n\n**不建议报考的人**\n\n❌ 身体条件不达标\n❌ 追求朝九晚五的生活\n❌ 家庭需要时间照顾\n\n---\n\n关于公安岗位有问题的，评论区问～",
+    "tags": [
+      "盐城公务员",
+      "盐城公安",
+      "警察",
+      "公安岗位",
+      "考公"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城公安岗值得报吗？待遇、工作强度全分析'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '公安岗位，在公考中一直是个\"特别\"的存在。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '很多人想报又不敢报，今天详细说说盐城公安岗的真实情况。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📊 **盐城公安基本情况**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '招录方式：省考/政法干警/单独招录'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '体检标准：比普通岗位严格'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '体能测试：有专门的体能要求'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '政审标准：比普通岗位更严格'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '💰 **待遇情况**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note017_images"
+}

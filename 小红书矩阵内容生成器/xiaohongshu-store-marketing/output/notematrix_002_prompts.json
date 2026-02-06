@@ -1,0 +1,67 @@
+{
+  "note_id": "matrix_002",
+  "note_data": {
+    "note_id": "matrix_002",
+    "title": "选岗选了五天，我终于想通了一件事",
+    "content": "说出来不怕笑话，岗位表出来那周我失眠了五天。\n\n每天打开电脑就是筛选-对比-纠结-放弃-重来。这个岗位在市区但竞争比太高，那个岗位竞争小但在县里回家不方便。我妈说选离家近的，我爸说选竞争小的，我自己更是一点主意都没有。\n\n室友看我天天魂不守舍，问我是不是分手了，我说比分手还难受。\n\n那几天我把各种公考博主的选岗视频都刷了一遍，看完更迷糊了。每个人说的都有道理，放我身上全用不了。\n\n直到后来找到一个做盐城本地考公的老师，他给我看了我想报那几个岗位往年的进面分数线、报名人数、竞争态势。用数据告诉我哪个更适合我现在的分数情况。\n\n突然明白了，选岗不能看感觉，得看数据。本地岗位的数据，还得找本地做得深的人才有。\n\n想通这个之后，我两个小时就确定了报名。",
+    "tags": [
+      "选岗攻略",
+      "盐城公务员",
+      "进面分数线",
+      "考公选岗",
+      "应届生求职"
+    ],
+    "persona": "应届焦虑妹"
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a vertical social media cover (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Center Title: '选岗选了五天，我终于想通了一件事'. Visual: Simple, aesthetic office desk setup or minimal abstract shapes. Soft lighting. Color palette: White, soft beige, and sage green. Text: '选岗选了五天，我终于想通了一件事' in bold, elegant Chinese font. Clean minimalist design, like a lifestyle magazine cover.",
+      "negative_prompt": "cluttered, dark, neon, complex, messy, distorted text, low quality"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '说出来不怕笑话，岗位表出来那周我失眠了五天。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '每天打开电脑就是筛选-对比-纠结-放弃-重来。这个岗位在市区但竞争比太高，那个岗位竞争小但在县里回家不方便。我妈说选离家近的，我爸说选竞争小的，我自己更是一点主意都没有。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '室友看我天天魂不守舍，问我是不是分手了，我说比分手还难受。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '那几天我把各种公考博主的选岗视频都刷了一遍，看完更迷糊了。每个人说的都有道理，放我身上全用不了。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '直到后来找到一个做盐城本地考公的老师，他给我看了我想报那几个岗位往年的进面分数线、报名人数、竞争态势。用数据告诉我哪个更适合我现在的分数情况。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '突然明白了，选岗不能看感觉，得看数据。本地岗位的数据，还得找本地做得深的人才有。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a vertical content slide (3:4 ratio). Style: minimalist aesthetic, white background, high quality, 900x1200 vertical. Content: A clean card layout with text. Main text: '想通这个之后，我两个小时就确定了报名。...'. Visual: Minimalist white background with subtle paper texture or simple line art. Focus on readability. clean modern typography, black text on white, elegant layout.",
+      "negative_prompt": "cluttered, dark, complex, unreadable, messy"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/notematrix_002_images"
+}

@@ -1,0 +1,73 @@
+{
+  "note_id": "180",
+  "note_data": {
+    "note_id": "180",
+    "title": "面试紧张怎么办？这几个方法亲测有效",
+    "content": "面试紧张是正常的\n怎么缓解？👇\n📊 紧张的表现\n• 声音发抖\n• 手脚发抖\n• 大脑空白\n• 语无伦次\n• 出汗\n📊 紧张的原因\n1. 怕说错\n2. 不够熟练\n3. 在乎结果\n4. 场景陌生\n📊 缓解方法\n【方法1：深呼吸】\n• 进考场前深呼吸\n• 4秒吸气\n• 7秒屏息\n• 8秒呼气\n【方法2：积极暗示】\n• 告诉自己\"我可以\"\n• \"紧张是正常的\"\n• \"我已经准备好了\"\n【方法3：转移注意力】\n• 不要想结果\n• 专注于当前的题\n• 一道一道来\n【方法4：充分准备】\n• 练得越多越不紧张\n• 熟悉的内容不会慌\n• 准备充分是最好的定心丸\n【方法5：接受紧张】\n• 适度紧张是好事\n• 说明你重视\n• 不要和紧张对抗\n📊 考场技巧\n1. 进去先问好\n   给自己缓冲时间\n2. 审题时调整\n   利用思考时间\n3. 语速放慢\n   宁可慢不要快\n4. 说不好也没关系\n   继续往下说\n💡 记住\n每个人都会紧张\n考官也理解\n正常发挥就好\n📍 你面试紧张吗？",
+    "tags": [
+      "面试紧张",
+      "公务员面试",
+      "缓解紧张",
+      "省考",
+      "上岸"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Xiaohongshu vertical cover (900x1200px). Information-dense Mind Map style. Central main title '面试紧张怎么办？这几个方法亲测有效' in bold Chinese font. Background: solid beige (#F5F5DC) or pale yellow (#FFFACD). Many branches radiating out with icons and key terms. Professional, detailed, knowledge-heavy look. Hand-drawn doodle aesthetics. No photorealism. 'One sheet to understand' vibe. High density information layout.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted, empty space, minimalist"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '面试紧张是正常的'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '怎么缓解？👇'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '📊 紧张的表现'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 声音发抖'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 手脚发抖'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 大脑空白'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 语无伦次'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Xiaohongshu vertical infographic (900x1200px). Dense educational content. Mind map or structured diagram. Bullet points, trees, diagrams. Beige/Paper background. Clear hierarchy. Black text for high readability. Educational content: '• 出汗'. Hand-drawn icons. Information-dense.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, minimalist, empty"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note180_images"
+}

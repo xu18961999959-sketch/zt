@@ -1,0 +1,73 @@
+{
+  "note_id": "066",
+  "note_data": {
+    "note_id": "066",
+    "title": "盐城公务员面试形式详解：结构化vs无领导",
+    "content": "笔试过了，面试怎么考？\n\n今天详细说说盐城公务员面试形式。\n\n📋 **盐城面试主要形式**\n\n**形式一：结构化面试（主流）**\n\n大部分岗位采用这种形式：\n- 考官提问，考生作答\n- 一般3-4道题\n- 每题思考+作答时间约5分钟\n- 总时间15-20分钟\n\n**形式二：无领导小组讨论**\n\n部分岗位可能采用：\n- 6-9人一组\n- 给定材料和话题\n- 小组讨论，达成共识\n- 总时间约60-90分钟\n\n📝 **结构化面试考什么？**\n\n**题型一：综合分析题**\n考察：对社会现象、政策的分析能力\n例：请谈谈你对XX现象的看法\n\n**题型二：组织计划题**\n考察：组织协调、活动策划能力\n例：领导让你组织XX活动，你怎么做？\n\n**题型三：人际关系题**\n考察：沟通协调、处理矛盾能力\n例：同事对你有意见，你怎么处理？\n\n**题型四：应急应变题**\n考察：处理突发情况能力\n例：XX紧急情况发生，你怎么办？\n\n**题型五：自我认知题**\n考察：对自身、岗位的认识\n例：你为什么报考这个岗位？\n\n📊 **面试评分标准**\n\n| 维度 | 权重 |\n|------|------|\n| 综合分析能力 | 25% |\n| 语言表达能力 | 20% |\n| 计划组织能力 | 20% |\n| 人际交往能力 | 15% |\n| 应变能力 | 10% |\n| 举止仪表 | 10% |\n\n💡 **面试准备建议**\n\n1️⃣ 笔试后就开始准备，不要等成绩\n2️⃣ 多练习，对着镜子或录视频\n3️⃣ 关注时政热点\n4️⃣ 模拟面试很重要\n\n---\n\n面试有疑问的，评论区可以问～",
+    "tags": [
+      "盐城公务员",
+      "公务员面试",
+      "结构化面试",
+      "面试技巧",
+      "公考面试"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城公务员面试形式详解：结构化vs无领导'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '笔试过了，面试怎么考？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '今天详细说说盐城公务员面试形式。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📋 **盐城面试主要形式**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**形式一：结构化面试（主流）**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '大部分岗位采用这种形式：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 考官提问，考生作答'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 一般3-4道题'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 每题思考+作答时间约5分钟'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note066_images"
+}

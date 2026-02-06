@@ -1,0 +1,73 @@
+{
+  "note_id": "016",
+  "note_data": {
+    "note_id": "016",
+    "title": "税务局vs市场监管局vs法院，盐城这3个单位怎么选？",
+    "content": "税务局、市场监管局、法院——盐城公考的3大热门！\n\n到底选哪个？今天一次说清楚。\n\n⚖️ **盐城税务局**\n\n**优势：**\n✅ 垂管单位，待遇稳定\n✅ 全国统一标准，相对公平\n✅ 工作规范，体系成熟\n✅ 招录人数相对多\n\n**劣势：**\n❌ 国考竞争激烈\n❌ 工作内容可能单一\n❌ 晋升空间看系统内机会\n\n**适合：** 追求稳定、喜欢规范工作的同学\n\n⚖️ **盐城市场监管局**\n\n**优势：**\n✅ 职能广，工作不单调\n✅ 基层接触面广\n✅ 省考招录，机会多\n\n**劣势：**\n❌ 工作可能较忙\n❌ 基层执法有压力\n❌ 待遇看地方财政\n\n**适合：** 喜欢综合性工作、不怕忙的同学\n\n⚖️ **盐城法院**\n\n**优势：**\n✅ 社会地位高\n✅ 专业性强，有成就感\n✅ 法律职业共同体\n\n**劣势：**\n❌ 要求法律职业资格证\n❌ 工作压力较大\n❌ 案多人少是常态\n\n**适合：** 法学专业、有法考的同学\n\n📊 **对比总结**\n\n| 维度 | 税务局 | 市场监管 | 法院 |\n|------|--------|----------|------|\n| 考试 | 国考 | 省考 | 省考 |\n| 门槛 | 相对低 | 较低 | 需法考 |\n| 待遇 | ⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐ |\n| 压力 | ⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |\n| 竞争 | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |\n\n💡 **我的建议**\n\n没有绝对的好坏，只有适不适合。\n\n选择时考虑：\n1. 自己的专业背景\n2. 对工作内容的偏好\n3. 能承受的竞争压力\n4. 长期职业规划\n\n---\n\n还纠结的话，评论区告诉我你的情况，帮你分析！",
+    "tags": [
+      "盐城公务员",
+      "税务局",
+      "市场监管局",
+      "法院",
+      "选岗对比"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '税务局vs市场监管局vs法院，盐城这3个单位怎么选？'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '税务局、市场监管局、法院——盐城公考的3大热门！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '到底选哪个？今天一次说清楚。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '⚖️ **盐城税务局**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**优势：**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**劣势：**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 国考竞争激烈'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 工作内容可能单一'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 晋升空间看系统内机会'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note016_images"
+}

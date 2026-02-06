@@ -1,0 +1,73 @@
+{
+  "note_id": "019",
+  "note_data": {
+    "note_id": "019",
+    "title": "盐城教师编vs公务员，女生到底选哪个？",
+    "content": "这个问题，每年都被问无数遍：女生考教师编还是公务员？\n\n以盐城为例，今天给个清晰的对比。\n\n⚖️ **盐城教师编特点**\n\n**优势：**\n✅ 寒暑假是最大福利\n✅ 工作稳定，有编制\n✅ 社会地位好，受尊重\n✅ 适合照顾家庭\n✅ 竞争相对小（部分学科）\n\n**劣势：**\n❌ 待遇比公务员低一些\n❌ 工作不止上课，还有很多杂事\n❌ 职称评定压力\n❌ 学生管理有挑战\n\n⚖️ **盐城公务员特点**\n\n**优势：**\n✅ 待遇相对更好\n✅ 发展空间更大\n✅ 工作类型多样\n✅ 社会地位高\n\n**劣势：**\n❌ 竞争激烈\n❌ 没有寒暑假\n❌ 部分岗位工作忙\n\n📊 **关键对比**\n\n| 维度 | 教师编 | 公务员 |\n|------|--------|--------|\n| 假期 | 寒暑假 | 正常节假日 |\n| 待遇 | ⭐⭐⭐ | ⭐⭐⭐⭐ |\n| 竞争 | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |\n| 压力 | 看学校 | 看单位 |\n| 自由度 | 相对固定 | 看岗位 |\n\n💡 **选择建议**\n\n**选教师编的情况：**\n✅ 真心喜欢教育事业\n✅ 看重寒暑假\n✅ 有相关专业背景\n✅ 打算照顾家庭\n\n**选公务员的情况：**\n✅ 追求更高发展\n✅ 不喜欢和学生打交道\n✅ 专业不适合教师\n✅ 能接受没有寒暑假\n\n🎯 **我的看法**\n\n没有绝对的好坏，关键是：\n1. 你喜欢什么样的工作\n2. 你的专业背景\n3. 你的人生规划\n\n教师和公务员都是好选择，适合自己的才是最好的。\n\n---\n\n还在纠结的姐妹，评论区说说你的情况～",
+    "tags": [
+      "盐城教师编",
+      "盐城公务员",
+      "女生考编",
+      "教师vs公务员",
+      "考公"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城教师编vs公务员，女生到底选哪个？'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '这个问题，每年都被问无数遍：女生考教师编还是公务员？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '以盐城为例，今天给个清晰的对比。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '⚖️ **盐城教师编特点**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**优势：**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**劣势：**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 待遇比公务员低一些'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 工作不止上课，还有很多杂事'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '❌ 职称评定压力'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note019_images"
+}

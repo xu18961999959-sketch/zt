@@ -1,0 +1,73 @@
+{
+  "note_id": "062",
+  "note_data": {
+    "note_id": "062",
+    "title": "申论从50到75，我用了这3个方法",
+    "content": "申论一直是很多考生的痛点...\n\n今天分享一位学员的申论提分方法，从50分提到75分！\n\n📈 **他的申论变化**\n\n```\n首次模考：48分\n2个月后：62分\n最终考试：75分\n```\n\n🔥 **方法一：材料阅读法改变**\n\n**以前的问题**：\n- 通读材料，再做题\n- 浪费时间，信息记不住\n\n**改进后**：\n1️⃣ 先看题目，明确找什么\n2️⃣ 带着问题读材料\n3️⃣ 边读边画关键词\n4️⃣ 分段标注，方便定位\n\n**效果**：\n做题速度快了，准确率也提高了\n\n🔥 **方法二：答题规范化**\n\n**以前的问题**：\n- 想到什么写什么\n- 格式混乱，逻辑不清\n\n**改进后**：\n1️⃣ 分点作答，清晰明了\n2️⃣ 用\"一是...二是...三是...\"\n3️⃣ 先总后分，结构清晰\n4️⃣ 字数控制在要求范围内\n\n**格式模板**：\n```\n一、问题/原因/对策：......\n二、......\n三、......\n```\n\n🔥 **方法三：大作文框架**\n\n**以前的问题**：\n- 不知道写什么\n- 论点论据都很空\n\n**改进后**：\n\n**开头模板**：\n- 背景引入 + 提出观点\n- 50-80字\n\n**中间论证**：\n- 分论点1 + 论据 + 分析\n- 分论点2 + 论据 + 分析\n- 分论点3 + 论据 + 分析\n- 每段150-200字\n\n**结尾**：\n- 总结升华\n- 50-80字\n\n📝 **日常练习方法**\n\n**每周练习量**：\n- 概括归纳题：3道\n- 综合分析题：2道\n- 提出对策题：2道\n- 大作文：1篇\n\n**练习要点**：\n1️⃣ 限时完成，模拟考场\n2️⃣ 对照答案，找差距\n3️⃣ 总结错误，避免重复\n4️⃣ 积累好词好句\n\n💡 **他的建议**\n\n1️⃣ 申论不是靠天赋，是靠练习\n2️⃣ 真题最重要，模拟题其次\n3️⃣ 每天看人民日报评论\n4️⃣ 字要写工整，卷面很重要\n\n---\n\n申论有困惑的，评论区问我～",
+    "tags": [
+      "盐城公务员",
+      "申论",
+      "申论技巧",
+      "公考备考",
+      "申论提分"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image with modern Chinese design. Title: '申论从50到75，我用了这3个方法'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, 4K quality, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '申论一直是很多考生的痛点...'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '今天分享一位学员的申论提分方法，从50分提到75分！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '📈 **他的申论变化**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '```'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '首次模考：48分'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '2个月后：62分'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '最终考试：75分'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide. Main content: '```'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability. 4K quality, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note062_images"
+}

@@ -1,0 +1,73 @@
+{
+  "note_id": "021",
+  "note_data": {
+    "note_id": "021",
+    "title": "盐城2025公务员录用数据分析：普通二本占比29.68%！",
+    "content": "很多同学问我：张老师，我是普通二本，能考上盐城公务员吗？\n\n今天用真实录用数据告诉你答案！\n\n📊 **盐城2025年公务员录用学历分布**\n\n根据官方数据整理：\n\n| 学历层次 | 录用人数 | 占比 |\n|---------|---------|------|\n| 普通二本院校 | 257人 | **29.68%** |\n| 普通一本院校 | 237人 | **27.37%** |\n| 民办院校 | 136人 | 15.70% |\n| 211院校 | 101人 | 11.66% |\n| 985院校 | 68人 | 7.85% |\n| 双一流院校 | 56人 | 6.47% |\n\n🔥 **关键发现**\n\n**发现一：普通本科是主力军！**\n普通二本+普通一本占比达到**57.05%**\n超过一半的上岸者都是普通本科！\n\n**发现二：名校不等于上岸**\n985/211加起来占比不到20%\n考公拼的是备考，不是学历\n\n**发现三：民办院校也有机会**\n民办院校占比15.70%，136人成功上岸\n学历不是天花板！\n\n📍 **盐城本地高校表现**\n\n盐城本地高校录用：54人\n包括盐城工学院、盐城师范学院等\n本地人优势明显！\n\n💡 **给普通本科同学的建议**\n\n1️⃣ **不要自我设限**\n数据证明，学历不是门槛，努力才是关键\n\n2️⃣ **扬长避短选岗位**\n避开要求研究生的岗位\n选择专业对口的岗位\n\n3️⃣ **用好本地优势**\n盐城本地人、本地高校，选岗有优势\n\n4️⃣ **拼备考质量**\n考试面前人人平等，分数说话\n\n5️⃣ **提前充分准备**\n名校学生学习能力强，你就用时间弥补\n\n---\n\n学历不好的同学，看完这个数据，还有什么理由放弃？\n\n评论区告诉我你的学历，一起加油！",
+    "tags": [
+      "盐城公务员",
+      "二本上岸",
+      "公务员学历",
+      "普通本科考公",
+      "考公"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '盐城2025公务员录用数据分析：普通二本占比29.68%！'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '很多同学问我：张老师，我是普通二本，能考上盐城公务员吗？'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '今天用真实录用数据告诉你答案！'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📊 **盐城2025年公务员录用学历分布**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '根据官方数据整理：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '| 学历层次 | 录用人数 | 占比 |'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '|---------|---------|------|'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '| 普通二本院校 | 257人 | **29.68%** |'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '| 普通一本院校 | 237人 | **27.37%** |'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note021_images"
+}

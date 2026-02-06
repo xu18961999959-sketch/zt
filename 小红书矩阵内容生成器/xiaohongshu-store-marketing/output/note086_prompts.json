@@ -1,0 +1,73 @@
+{
+  "note_id": "086",
+  "note_data": {
+    "note_id": "086",
+    "title": "为什么我坚持做一对一选岗？8年老师的思考",
+    "content": "做了8年公考培训，有一件事我一直坚持做——一对一选岗指导。\n\n💭 **为什么我觉得选岗很重要？**\n\n这8年，我见过太多这样的情况：\n\n- 笔试130分，报了热门岗，没进面\n- 笔试120分，报对岗位，成功上岸\n- 同样的分数，不同的选择，完全不同的命运\n\n**选岗，真的是公考中最容易被忽视，却最能影响结果的环节。**\n\n📊 **一组数据**\n\n我统计了帮助过的200+学员：\n- 按建议选岗的：上岸率78%\n- 自己随意选的：上岸率约30%\n\n差距不是一点点。\n\n🔍 **我的选岗服务包含什么？**\n\n**1️⃣ 个人条件分析**\n- 学历、专业、户籍、年龄\n- 笔试预估分数\n- 个人优势劣势\n\n**2️⃣ 岗位匹配推荐**\n- 筛选所有可报岗位\n- 分析各岗位竞争态势\n- 推荐最适合的3-5个岗位\n\n**3️⃣ 竞争比预测**\n- 基于历史数据分析\n- 实时跟踪报名人数\n- 调整报名策略\n\n**4️⃣ 最终报名建议**\n- 综合分析后给出建议\n- 解答所有疑问\n- 报名前确认\n\n💡 **为什么选择我？**\n\n✅ **本地数据精准**\n深耕盐城8年，掌握各岗位历史数据\n\n✅ **经验丰富**\n帮助200+学员成功选岗\n\n✅ **全程跟踪**\n不是选完就不管，一直跟到结果\n\n✅ **客观真实**\n不夸大，不忽悠，实事求是\n\n📌 **服务详情**\n\n- 服务价格：1999元\n- 服务内容：一对一深度选岗指导\n- 服务周期：从岗位表发布到报名结束\n- 额外赠送：后续备考问题随时答疑\n\n🎁 **新年福利**\n\n现在报名笔试全程班（3999元）\n**赠送价值299元选岗指导课程**\n\n---\n\n想了解更多？私信我，免费帮你做一次初步分析！",
+    "tags": [
+      "盐城公务员",
+      "选岗指导",
+      "正图教育",
+      "公考服务",
+      "一对一"
+    ],
+    "image_descriptions": []
+  },
+  "prompts": [
+    {
+      "page": 1,
+      "type": "cover",
+      "prompt": "Create a 3:4 vertical social media cover image, resolution 900x1200 pixels. Title: '为什么我坚持做一对一选岗？8年老师的思考'. Use vibrant gradient background (blue to purple), clean modern Chinese typography, bold fonts. Add subtle icons related to public service exams (books, government building silhouettes). High contrast, professional modern infographic style.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly, distorted"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '做了8年公考培训，有一件事我一直坚持做——一对一选岗指导。'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '💭 **为什么我觉得选岗很重要？**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '这8年，我见过太多这样的情况：'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 笔试130分，报了热门岗，没进面'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 笔试120分，报对岗位，成功上岸'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '- 同样的分数，不同的选择，完全不同的命运'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '**选岗，真的是公考中最容易被忽视，却最能影响结果的环节。**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "prompt": "Create a 3:4 vertical modern infographic slide, resolution 900x1200 pixels. Main content: '📊 **一组数据**'. Use clean layout with Chinese text, vibrant colors (gradient backgrounds), icons/illustrations. Modern Chinese typography, high readability, professional design.",
+      "negative_prompt": "blurry, low quality, watermark, text errors, cluttered, low contrast, ugly"
+    }
+  ],
+  "output_dir": "/Users/xusheng/Desktop/视频素材/课程/智能体/00 skill/0107 小红书/小红书矩阵内容生成器/xiaohongshu-store-marketing/output/note086_images"
+}
